@@ -6,3 +6,5 @@ Thinking : Vector is an operating system. Refers to self-dependencies. Express t
 
 What is the HYPER and hyper prime:
 https://tr.pinterest.com/hyperplane/
+
+![What is the hyper?](https://tr.pinterest.com/pin/512847476295108639/)
